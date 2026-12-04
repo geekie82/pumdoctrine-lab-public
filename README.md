@@ -60,10 +60,6 @@ published next to the results.
   + CSRF. **[M 2026-12-03]**
 - **Console consumes credentials.** Connect & API saves and tests the upstream; it points
   to Account → Admin credentials for creation and carries no creation control. **[M 2026-12-03]**
-- **Flash-only model policy.** `PUMCORE_MODELS=deepseek-flash` is the single allowlist.
-  `/v1/models` returns only flash; a request for `deepseek-v4-pro` returns **400**
-  `model not allowed` and is audited as `model_denied`. The semantic cache and the
-  upstream prompt cache are unchanged. **[M 2026-12-03]**
 - **Evaluator path.** invite → key → first call **200** → `verify-online.sh`
   **EVIDENCE VERIFIED**; the invite, welcome and console link to the facts, guide and
   verifier. **[M 2026-12-03]**
@@ -118,7 +114,6 @@ above are kept, not rewritten.
   and the invite all link to the public facts, the evaluation guide and
   `verify-online.sh`; the verifier re-downloads every file rather than trusting a cache.
   **[M 2026-12-03]**
-- **The model policy is flash-only and enforced** (see B2). **[M 2026-12-03]**
 - **Fresh counts (current).** 95 routes (26 admin) · 185 tools · 111 modules · 185 test
   files · 83,546 audit entries · 6,502 receipts. **[M 2026-12-04]**
 - **Known limitations, published beside the wins:** no external audit; the public proof

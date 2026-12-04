@@ -2,7 +2,7 @@
  "files": {
   "LICENSE": "fb48d79b4b70b6562bfc228b2626496eb0f1e305bc080464e651d78edb59ac61",
   "PUBLIC-VERIFICATION.md": "694debe14dda4eaa6f1cf8957c9aa0b855fc226bd42c987679e82d29b350eb84",
-  "README.md": "5157a098692ceddf87e39d4aba0d535054c98db0e1f074b3abfb9c47a0b5ca7a",
+  "README.md": "e9c37665b7f831e8381a004651b728b1622094b6511d3b817c512d00f656e92b",
   "prove_it.py": "4a5bcc56affa482b9e1d1ceb451ffe8d9b74ef506b4bae75d4aa83c2cfc84cd9",
   "public-key.pem": "ee38358947370ba747d40fb9cb9a7a4b1e34f51f5860273f668b1d72c00f990d",
   "sample-receipt.json": "8592c983ea3f609abff361ea48c244c60ec4d5e23514eb5fd12a0b07e78b243a",
@@ -11,7 +11,7 @@
   "verify.sh": "93b594e264bd4a249f4dd645d005e3cd5c0ffa85979ebedaf3b9eefdb6e8963e",
   "verify_receipt.py": "ab700f3c2096e525370fe50c17ec4391f2c42d53cfa474129d3c4a696ce14777"
  },
- "generated": "2026-12-04T08:09:43Z",
- "manifest_sha256": "cdd5bd39ab84b8e97743af936ebd33919de070ab06f707f77a4ce4844a18266c",
+ "generated": "2026-12-04T12:08:45Z",
+ "manifest_sha256": "6ce57ad860e3755d2f52cf67e58e22636c574246d89de5e87424073ba4711608",
  "note": "sha256 of every published verification file; public packet for pumdoctrine-lab-public"
 }
